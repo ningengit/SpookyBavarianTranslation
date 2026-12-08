@@ -264,6 +264,11 @@ public static class BavarianMod
         patcher.SetStringInMethod<SavePickerSave>(nameof(SavePickerSave.Start), " (NICE)", BavarianTranslationsFromJSON.Translate(" (NICE)"));
         patcher.SetStringInMethod<SavePickerSave>(nameof(SavePickerSave.Start), "ROOM: {0}", BavarianTranslationsFromJSON.Translate("ROOM: {0}"));
 
+        patcher.SetStringInMethod<SavePickerSave>(nameof(SavePickerSave.OnMansionPicked), "INVALID SAVE", "UNGÜLTIGER SPUISTAND");
+        patcher.SetStringInMethod<SavePickerSave>(nameof(SavePickerSave.OnMansionPicked), "You attempted to escape while you were in danger by closing the game. For this your punishment is that you must start over.", "Bist ja a ganz a schlaua Fuchs, ha? Kaum wird’s gefährlich, würgst einfach s’Spui o und machst di aus’m Staub. Nix da! Dafür fangst jetzt schön brav wieder bei Null o!");
+
+
+
         patcher.AddBeforeRun<UnknownSpec1FakeGameover2Controller>(nameof(UnknownSpec1FakeGameover2Controller.Awake), (instance) =>
         {
             instance.passwordInfo.password = BavarianTranslationsFromJSON.Translate("CLOSED");

@@ -5,5 +5,10 @@
     <LangVersion>latest</LangVersion>
     <UseLocalFramework Condition="'$(UseLocalFramework)' == ''">false</UseLocalFramework>
     <LocalFrameworkDir Condition="'$(LocalFrameworkDir)' == ''">$(MSBuildThisFileDirectory)..\EasyModMaker</LocalFrameworkDir>
+
+    <_SpookyManagedSteamX86>C:\Program Files (x86)\Steam\steamapps\common\Spooky's Jump Scare Mansion HD Renovation\SpookyUnity_Data\Managed</_SpookyManagedSteamX86>
+    <_SpookyManagedSteam64>C:\Program Files\Steam\steamapps\common\Spooky's Jump Scare Mansion HD Renovation\SpookyUnity_Data\Managed</_SpookyManagedSteam64>
+    <GameManaged Condition="'$(GameManaged)' == '' and '$(GameManagedDir)' == '' and '$(GAME_MANAGED_DIR)' == '' and Exists('$(_SpookyManagedSteamX86)\UnityEngine.CoreModule.dll')">$(_SpookyManagedSteamX86)</GameManaged>
+    <GameManaged Condition="'$(GameManaged)' == '' and '$(GameManagedDir)' == '' and '$(GAME_MANAGED_DIR)' == '' and Exists('$(_SpookyManagedSteam64)\UnityEngine.CoreModule.dll')">$(_SpookyManagedSteam64)</GameManaged>
   </PropertyGroup>
 </Project>

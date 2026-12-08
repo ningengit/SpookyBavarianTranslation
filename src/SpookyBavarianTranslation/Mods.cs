@@ -13,6 +13,7 @@ public static class ModList
         var plan = new ModPlan();
 
         // ---- strings ----
+        plan.Edit(SharedAssets1.PressToContinue_TextMeshProUGUI_3097).Set(x => x.m_text, "Drück wos um weiter zu macha");
         plan.Edit(EmScenes.HusksSpawn.Interactor_DollhouseModalInteractable).Update(x => x.promptText.defaultEn, BavarianTranslationsFromJSON.Translate);
         plan.Edit(Level0.LoadingText_TextMeshProUGUI).Set(x => x.m_text, "Lod d'Asset-Definitiona...");
         plan.Edit(Level0.WarningTitle_TextMeshProUGUI).Set(x => x.m_text, BavarianTranslationsFromJSON.Translate("WARNING"));
@@ -502,6 +503,23 @@ public static class ModList
             .Set(x => x.kvps[5].defaultEn, "Servus film crew, I wünschte i hätt\nno batterie um aufzunehmen aber egal.\nI hab ne geile japanische schule gfundn\nja und ich kann auch japanisch\nkonnichiwa. Do gibt's aa Fleish und a\nRestaurant und wos a imma \"gl labs\" is\ni woass ned ob i des Fleisch essn soll.")
             .Set(x => x.kvps[6].defaultEn, "Ok Crew, i bin hier fertig hob ma\nSichel um mich von die Haider zu\nverteidign wenigstens des denn i ko\nnimmer nach oben denn i bin scho\nziemlich weit runter.")
             .Set(x => x.kvps[7].defaultEn, "Ok Film crew, i denk i bin scho nah\nam a Ausgang. I denk i mach erstmoi a\npause hier in nem Herrenhaus. \nWenigstens besser als Altschauerberg.");
+        plan.Edit(EmData.EM5NoteLoc)
+            .Set(x => x.kvps[0].defaultEn, "Erste Notiz\nLieber Leser,\n\nI hoass Josef Neiberger.\nAnscheinend bin i in a Terror Haus\ngfanga. Als ersts docht i des wär\na Schmarrn Haus mit Spuk-Karton\nFiguren und nervige Hintergrund\ngeraische und jo des is scho de\ngoanze Zeid so woasst?\n\nI schreib moi des ois auf fois\nirgendwer mi verfoigt.\n\nScheene Griaß,\nJN")
+            .Set(x => x.kvps[1].defaultEn, "Zwoate Notiz\nLieber Leser,\n\nHeid war a merkwürdiger Dog, I hob a\nbayerisches geist mädl gfundn und de\nhod gsogt des i hier fia imma gfanga\nbin. i hob gsogt lass mi in ruah wennst\nned helfa wuist und sie is in d'bodn\nganga. \n\nScheene Griaß,\nJN")
+            .Set(x => x.kvps[2].defaultEn, "Dritte Notiz\nLieber Leser,\n\n.Dieser Herrenhaus hod a religiösen\nort. i hob a raum heid gfundn mit\nLateinische texte und da is aa a\nFigur kemma mit a riesign waffe.\nDie is langsam und i hob a sachen\ngseng vo dem i Koa Ahnung hab wos\nse san.\n\nScheene Griaß,\nJN")
+            .Set(x => x.kvps[3].defaultEn, "Vierte Notiz\nLieber Leser,\n\n.SHIKA NOKO NOKO NOKO KOSHITAN TAN!!\n\nI sogs eich i hob so a merkwürdige\ngstoit mit Hirschgeweihe gseng so\netwas wia nokotan. i hob dann des\nliadl \"shika noko nko koshitan tan\"\ngsunga und des Vieh war verwirrt\nes woite des i ihm beitrete aber\nder woite des dann ned weil i zu\n\"unhinged\" bin.\n\nScheene Griaß,\nJN")
+            .Set(x => x.kvps[4].defaultEn, "Fünfte Notiz\nLieber Leser,\n\n.Dieser ort is voi mit irgendwelcha\nleid hier hosd a Japaner zipfel Geist\na Hirsch Zipfel, a Tausendfüßler Zipfel,\na Karton-ton-abspiel-Zipfel und vuis\nmehr wos is des? i glaab de SCP\nfoundation wäre eifersüchtig von den\nschiere Anzahl o zipfeln do herin.\n\nScheene Griaß,\nJN")
+            .Set(x => x.kvps[5].defaultEn, "Sechste Notiz\nLieber Leser,\n\n.De wäid is Koa perfekter ball\nLiebe und Glücklichkeit auf d'rechtn\nseitn, qual, aufruhr auf d'linkn.\ntrinke und erblike de wunderscheenen\nunperfekten seitn des lebens.\n\nScheene Griaß,\nJN")
+            .Set(x => x.kvps[6].defaultEn, "Siebte Notiz\nLieber Leser,\n\n.Wenn a Protagonist verschwindet kimmt\nimma a neia. Ma Körper is nimma im\nguten zustand bluad kimmt ausse, Leser\nsei ned entmutigt mei lem endet aber\ndei lem geht weiter Sehe die wäid\nin ihre Scheen und Unschenheid und\nbefrage d'Macht und d'Kontrolle von\nMenschn in position.\n\nScheene Griaß,\nJN");
+        plan.Edit(EmData.EM6NoteLoc)
+            .Set(x => x.kvps[0].defaultEn, "Recherchen Meldung #153\n\nDurch des netherportal hob i einige\nneie und fabelhafte designs fia\nspecimen oans gseng und aa neie\nwege wie ma Soldaten bekommt.\n\nHeid hab i lauter piglins gseng und\nich hatte Koa Gold und sie wollten\nmi tot aber i bin scho tot lol :D\nda hob i dann dera Gold 'ausgeliehen'.")
+            .Set(x => x.kvps[1].defaultEn, "Recherchen Meldung #154\n\nHeid hab i mal docht wos fia a\ndesign i specimen oans geba ko,\nund i docht warum ned da \nWolpertinger? er is scheu und\nfia Menschen eigentlich harmlos,\nalso warum ihn ned angsteinflößend\ndosteihn? wenn er sich bedroht fuit\nspritzt des Tier a sau kranke\nFlüssigkeit des SIEBEN Jahre hält.")
+            .Set(x => x.kvps[2].defaultEn, "Recherchen Meldung #155\n\nHeid hod so a deppatta GL Labs \nMitarbeiter mir erzäid ma design wäre\nned erkennbar und des da Wolptertinger\nned echt is ich so spetzl Fabelwesen\nko ma do aa verwenda hob ihn dann a\nbackpfeipfen gem und ihn mit ma minigun\nkomplett weggeschizzn.")
+            .Set(x => x.kvps[3].defaultEn, "Recherchen Meldung #156\n\nWarum meckern de des i bairisch sprech?\nok des ganze Team is deitsch aber i\nsprech scho dera \"hochdeutsch\" quatsch.\n\ni glaab selbst du da Leser wenns des \nliest du kannst mi scho versteng glaab \ni i werd ned \"richtiges Deitsch\" sprecha\ndenn wos is \"richtig\"? des sogt nur \nirgenda depp und bayrisch is ned foisch..\nZefix...")
+            .Set(x => x.kvps[4].defaultEn, "Recherchen Meldung #157\n\nI hab a lustige idee i werd des ganze\nGL Labs team mit KI generirten schmoan\nverarscha so wie 'specimen 9 is ausse\nund macht richtig ois sauber' so a \nbisschl Panic bei gl labs wird aa Koa\nsau merka des i des war XD.")
+            .Set(x => x.kvps[5].defaultEn, "Recherchen Meldung #158\n\nI hobs gedoan.. und des war ziemlich\nlustig da war so a typ da reif 'ALARM\nALARM!' und ois war rot und de schrein\nalle so rum wie damische Hühner \nspecimen 9 war total verwirrt musste\nmoi überleng alle schrein herum während\nKoa Gefahr is und specimen 9 denkt si\nso 'seids no guad im kopf?'desHoms \nverdient diese hochdeitsch zipfel.")
+            .Set(x => x.kvps[6].defaultEn, "Recherchen Meldung #159\n\nLeid jetzt ham ma krieg des geht\nnimma a GL Labs Mitarbeiter hod ma\ngsogt des ma unser titel von unser\nHaus ersetzn soin weil a anderer\nhaus weit entfernt den selben nam\nhod ne i werd do eimaschieren i hob\nois a messer, mini gun und ne arme\ni schoff des.")
+            .Set(x => x.kvps[7].defaultEn, "Recherchen Meldung #160\n\nLaaft leid! da nächstn welln da \nMonstern kimmt scho und des is des\nguade i hoff dass des andere Haus\nsei nam ändert denn i werds ned doan\ndes is mei nam und my Uhrheberecht!\negal wos de Mitarbeiter song woin\ni hob all des Geld fia grußelige\nsacha und getrocknete nuddln aus\ngem des wird ois scho.");
 
         // ---- other values ----
         plan.Edit(SharedAssets1.ScoreTitle_RectTransform).Set(x => x.sizeDelta.x, 200.0f);
@@ -600,6 +618,7 @@ public static class ModList
         plan.ReplaceTexture(Mansionroomdefs.SCARE_09B, "Textures/SCARE_09B__mansionroomdefs_8151009531055040716.png");
         plan.ReplaceTexture(Mansionroomdefs.ART_09_Texture2D, "Textures/ART_09__mansionroomdefs_8657119657950577801.png");
         plan.ReplaceTexture(Mansionroomdefs.ART_04_Texture2D, "Textures/ART_04__mansionroomdefs_8660908949506810593.png");
+        plan.ReplaceTexture(Mansionroomdefs.ART_12_Texture2D, "Textures/Dirndl_Lederhosen_und_sachen.png");
         plan.ReplaceTexture(Mansionrooms.School_SharedAssets.EX_02_spr, "Textures/EX_02_spr__mansionrooms_33.png");
         plan.ReplaceTexture(Mansionrooms.Elevator_01_SharedAssets.Button_01, "Textures/Button_01__mansionrooms_33.png");
         plan.ReplaceTexture(Mansionrooms.MAD_New_SharedAssets.mad_pc_spr_strip6, "Textures/mad_pc_spr_strip6__mansionrooms_35.png");
@@ -657,6 +676,23 @@ public static class ModList
         plan.ReplaceTexture(DollScenes.DollTestRemap_SharedAssets.FRAME_02, "Textures/FRAME_02.png");
         plan.ReplaceTexture(DollScenes.DollTestRemap_SharedAssets.FRAME_03, "Textures/FRAME_03.png");
         plan.ReplaceTexture(DollScenes.DOLL_LAB_SharedAssets.DAD, "Textures/DAD.png");
+        plan.ReplaceTexture(Mansionkillscreens.Credits_SharedAssets.spookyArtSheet, "Textures/spookyArtSheet.png");
+        plan.ReplaceTexture(Specimen.Merchant256, "Textures/Bayern_Merchant256.png");
+        plan.ReplaceTexture(Specimen.MerchantEvil256, "Textures/Bayern_MerchantEvil256.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_01, "Textures/Hausbräu.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_01B, "Textures/HausbräuB.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_02, "Textures/SPOOKYS FUSSBALL CLUB BAYERN MINGA.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_02B, "Textures/SPOOKYS FUSSBALL CLUB BAYERN MINGAB.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_03, "Textures/haferlschuh.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_03B, "Textures/haferlschuhB.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_04, "Textures/prinzregententorte.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_04B, "Textures/prinzregententorteB.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_05, "Textures/Wolpertinger.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_05B, "Textures/WolpertingerB.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_10, "Textures/Leberkass.png");
+        plan.ReplaceTexture(Mansionroomdefs.SCARE_10B, "Textures/LeberkassB.png");
+
+
 
         // ---- audio ----
         plan.ReplaceAudio(DollScenes.DOLL_LAB_SharedAssets.PANIC, "Audio/panic.ogg");
