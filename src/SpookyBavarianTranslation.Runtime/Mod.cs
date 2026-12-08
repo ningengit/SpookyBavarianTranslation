@@ -48,7 +48,7 @@ namespace SpookyBavaria
 
             //ModExternalAssets.Load_PNG_From_Ressource_Into_Dictionary(PlainAndEasyInjector.Properties.Resources.KenneIchNicht, "KenneIchNicht");
 
-            //SceneManager.sceneLoaded += MakeRadioScene;
+            SceneManager.sceneLoaded += MakeRadioScene;
         }
 
         private void MakeRadioScene(Scene scene, LoadSceneMode mode)
