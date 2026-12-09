@@ -124,11 +124,16 @@ public static class ModList
         plan.Edit(EmScenes.UnknownSpec3Killscreen.KillText_TextMeshProUGUI).Set(x => x.m_text, "HINTER DERA PFORTN ZUM HIMMELREICH LIEGT\nD'WAHRE WÄID.\nA WÄID, SCHEENER ALS JEDER DRAM...\nA WÄID WO DA HERRGOTT ALL DEI\nDIAFSTN SEHNSÜCHTE WAHR MACHT.\nA WÄID VOLLER GNAD’ UND\nDA GÖTTLICHEN PRACHT VON ALLE HEILIGEN...\nA WÄID WO D'HEILIGEN IM CHOR SINGEN,\nBLOSS UM DI IN IHRA GÖTTLICHEN MITTN AUFZUNEHMA.");
         plan.Edit(EmScenes.EndlessGenericGameover.JumpScaresLabel_TextMeshProUGUI).Set(x => x.m_text, "SCHRECKE:");
         plan.Edit(EmScenes.EndlessGenericGameover.SpecimenLabel_TextMeshProUGUI).Set(x => x.m_text, "ZIPFEL:");
-        plan.Edit(EmScenes.EndlessGenericGameover.ScreenTitle_TextMeshProUGUI_591).Set(x => x.m_text, "ENDLOS MODUS");
+        plan.Edit(EmScenes.EndlessGenericGameover.ScreenTitle_TextMeshProUGUI_591).Set(x => x.m_text, string.Empty);
         plan.Edit(EmScenes.EndlessGenericGameover.ScoreLabel_TextMeshProUGUI_592).Set(x => x.m_text, "RAUM:");
         plan.Edit(EmScenes.EndlessGenericGameover.TextMeshPro_Text_TextMeshProUGUI_598).Set(x => x.m_text, "Vorhärige Punktzahl ist besser");
         plan.Edit(EmScenes.EndlessGenericGameover.ScoreErrorReason_TextMeshProUGUI).Set(x => x.m_text, "Grund");
-        plan.Edit(EmScenes.EndlessGenericGameover.ReportTitle_TextMeshProUGUI).Set(x => x.m_text, "ERGEBNISS");
+        plan.Edit(EmScenes.EndlessGenericGameover.ReportTitle_TextMeshProUGUI).Set(x => x.m_text, "ERGEBNIS");
+        plan.Edit(EmScenes.EndlessGenericGameover.ResultTitle_TextMeshProUGUI).Set(x => x.m_text, "ERGEBNIS");
+        plan.Edit(EmScenes.EndlessGenericGameover.ScoreLabel_TextMeshProUGUI_595).Set(x => x.m_text, "RAUM:");
+        plan.Edit(EmScenes.EndlessGenericGameover.RankLabel_TextMeshProUGUI).Set(x => x.m_text, "PLOTZ:");
+        plan.Edit(EmScenes.EndlessGenericGameover.PressToContinue_TextMeshProUGUI).Set(x => x.m_text, "Drück wos um weida zmacha:");
+        plan.Edit(EmScenes.EndlessGenericGameover.SubmittingScoreLabel_TextMeshProUGUI).Set(x => x.m_text, "Punktzoi wird abgsendet");
         plan.Edit(KhData.HOSIngame).ForEach(x => x.kvps, el => el.Update(e => e.defaultEn, BavarianTranslationsFromJSON.Translate));
         plan.Edit(KhData.HOSNotes)
             .Set(x => x.kvps[0].defaultEn, "Dr. Ludwig\r\nOnkologe\r\n\r\n\r\nDea Patient hod erhiate Depressionen\r\ngzeigt nachdem dea mitbekomma hod\r\ndes ea a unheilbare Krankheit hod.\r\n\r\nI hob a Antidepressivum verschriam\r\num des zu bessan aba mia wurd späda\r\ngsogt des i des abgebrochn habe.\r\n\r\nI ko mi ned erinnern des i des gmacht\r\nhob. Hoban di an Vogel? oda bin I \r\nnarrisch?")
@@ -585,13 +590,19 @@ public static class ModList
         plan.ReplaceTexture(Mansionkillscreens.SpecTwelveKillscreen_SharedAssets.FACE_02_spr, "Textures/FACE_02_spr__mansionkillscreens_3.png");
         plan.ReplaceTexture(Mansionkillscreens.SpecTwelveKillscreen_SharedAssets.FACE_02b_spr_tall, "Textures/FACE_02b_spr_tall__mansionkillscreens_5.png");
         plan.ReplaceTexture(Mansionkillscreens.NeutralEnding_SharedAssets.neutral_ending_bg, "Textures/neutral_ending_bg__mansionkillscreens_5.png");
-        plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_03, "Textures/gameover_spr_03__mansionkillscreens_4.png");
         plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.menu4_tex_UI, "Textures/menu4_tex_UI__mansionkillscreens_5.png");
         plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_01, "Textures/gameover_spr_01__mansionkillscreens_6.png");
-        plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_04, "Textures/gameover_spr_04__mansionkillscreens_7.png");
         plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_02, "Textures/gameover_spr_02__mansionkillscreens_9.png");
-        plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_06, "Textures/gameover_spr_06__mansionkillscreens_10.png");
+        plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_03, "Textures/gameover_spr_03__mansionkillscreens_4.png");
+        plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_04, "Textures/gameover_spr_04__mansionkillscreens_7.png");
         plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_05, "Textures/gameover_spr_05__mansionkillscreens_11.png");
+        plan.ReplaceTexture(Mansionkillscreens.GenericGameover_SharedAssets.gameover_spr_06, "Textures/gameover_spr_06__mansionkillscreens_10.png");
+        plan.ReplaceTexture(EmScenes.EndlessGenericGameover_SharedAssets.gameover2_spr_01, "Textures/gameover_spr_01__mansionkillscreens_6.png");
+        plan.ReplaceTexture(EmScenes.EndlessGenericGameover_SharedAssets.gameover2_spr_02, "Textures/gameover_spr_02__mansionkillscreens_9.png");
+        plan.ReplaceTexture(EmScenes.EndlessGenericGameover_SharedAssets.gameover2_spr_03, "Textures/gameover_spr_03__mansionkillscreens_4.png");
+        plan.ReplaceTexture(EmScenes.EndlessGenericGameover_SharedAssets.gameover2_spr_04, "Textures/gameover_spr_04__mansionkillscreens_7.png");
+        plan.ReplaceTexture(EmScenes.EndlessGenericGameover_SharedAssets.gameover2_spr_05, "Textures/gameover_spr_05__mansionkillscreens_11.png");
+        plan.ReplaceTexture(EmScenes.EndlessGenericGameover_SharedAssets.gameover2_spr_06, "Textures/gameover_spr_06__mansionkillscreens_10.png");
         plan.ReplaceTexture(Mansionkillscreens.SpecEightForestKillscreen_SharedAssets.deer_effects_1, "Textures/deer_effects_1__mansionkillscreens_15.png");
         plan.ReplaceTexture(Mansionkillscreens.SpecThirteenKillscreen_SharedAssets.FACE_03b_spr_UI, "Textures/FACE_03b_spr_UI__mansionkillscreens_3.png");
         plan.ReplaceTexture(Mansionkillscreens.SpecThirteenKillscreen_SharedAssets.FACE_03_spr_UI, "Textures/FACE_03_spr_UI__mansionkillscreens_5.png");
